@@ -1,0 +1,157 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Machine Learning Models (Large Files)
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# Exclude specific large model files
+yolov8n.pt
+yolov8s.pt
+yolov8x.pt
+best.pt
+
+# Training Data & Datasets
+/datasets/
+/data/
+*.zip
+*.tar.gz
+*.rar
+
+# Video Files (Large)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Image Files (if many)
+# *.jpg
+# *.jpeg
+# *.png
+# *.bmp
+# *.tiff
+
+# Output Files
+/outputs/*.mp4
+/outputs/*.avi
+traffic_analysis_*.mp4
+traffic_stats_*.csv
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Docker
+Dockerfile.dev
+docker-compose.override.yml
+
+# Node.js (if adding frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build
+/frontend/build/
+/frontend/dist/
+
+# Coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Profiling
+.prof
+
+# Keep important directories but ignore their large contents
+runs/detect/*/weights/
+!runs/detect/train4/weights/best.pt
+
+# Keep one example video for demo
+!videos/video21.mp4
+
+# Keep outputs directory structure but ignore large files
+outputs/*
+!outputs/.gitkeep
+!outputs/README.md
