@@ -4,7 +4,7 @@
 
 An intelligent traffic management system that leverages deep learning and computer vision to dynamically optimize traffic signal timing in real-time. The system uses YOLOv8 for multi-class vehicle detection, implements adaptive algorithms for signal control, and provides comprehensive analytics for urban traffic optimization. Features include multi-camera feed processing, speed estimation, vehicle classification, and data-driven decision making for smart city applications.
 
-**Academic Level:** CSE 4th Year Major Project  
+
 **Domain:** Artificial Intelligence, Computer Vision, Smart Cities  
 **Technologies:** Deep Learning, Real-time Video Processing, Adaptive Algorithms
 

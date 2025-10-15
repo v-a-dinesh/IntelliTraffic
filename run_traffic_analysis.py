@@ -12,10 +12,12 @@ Features:
 - Vehicle detection and tracking with persistent IDs
 - Data-driven decision making for smart city applications
 - Real-time adaptive green light timing algorithms
-
-Academic Project: CSE 4th Year Major Project
-Group: Group 3
-Institution: CSE-SF-2025
+- Comprehensive reporting with CSV export and annotated video output
+- User-friendly display with live video feed and statistics overlay
+- Modular and extensible architecture for future enhancements
+- Error handling and user prompts for missing files
+- Configurable parameters for easy tuning and experimentation
+- Performance optimizations for real-time processing
 Technologies: Deep Learning, Computer Vision, Real-time Video Processing
 """
 
