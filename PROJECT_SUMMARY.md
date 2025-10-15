@@ -339,10 +339,7 @@ The system is **production-ready** and can be deployed for:
 ## 📞 Project Information
 
 **Project:** IntelliTraffic: AI-Powered Adaptive Traffic Signal Management System  
-**Group:** Group 3  
-**Institution:** CSE-SF-2025 (4th Year Major Project)  
-**Date:** October 15, 2025  
-**Status:** ✅ Completed & Tested
+
 
 ---
 
