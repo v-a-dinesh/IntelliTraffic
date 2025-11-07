@@ -125,7 +125,12 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# React build
+# Next.js build
+/dashboard/.next/
+/dashboard/out/
+/dashboard/build/
+
+# React build (old)
 /frontend/build/
 /frontend/dist/
 
